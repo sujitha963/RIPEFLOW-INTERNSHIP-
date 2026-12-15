@@ -44,10 +44,21 @@ This project gave me practical experience with Agentic AI, MCP integration, and 
 
 <img width="1917" height="1010" alt="Screenshot 2026-12-10 095313" src="https://github.com/user-attachments/assets/9713d729-e91d-4f70-a702-1772dd756930" />
 
+
+
 <img width="1916" height="1018" alt="Screenshot 2026-12-10 090203" src="https://github.com/user-attachments/assets/72bef596-9ae5-47a7-9997-1b6aa244bab8" />
+
+
+
 
 <img width="442" height="746" alt="Screenshot 2026-12-10 095752" src="https://github.com/user-attachments/assets/7b04cfdb-5a7e-4bcf-8dd6-34269501b938" />
 
+
+
+
 <img width="1917" height="996" alt="Screenshot 2026-12-10 084952" src="https://github.com/user-attachments/assets/f0d7bcdc-9d20-4d8c-a7c3-f0035aec89b5" />
+
+
+
 
 <img width="1917" height="1078" alt="Screenshot 2026-12-10 090146" src="https://github.com/user-attachments/assets/0eed0fbe-035b-4bf2-9cee-c699a0015403" />
