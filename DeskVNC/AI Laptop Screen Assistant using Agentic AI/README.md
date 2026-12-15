@@ -34,11 +34,7 @@ I provided an instruction through OpenCode:
 
 The AI agent accessed my system, opened Notepad, entered the requested text, and captured the screen again to verify the output.
 
-**Result:** Successfully demonstrated AI-driven desktop interaction and automated text entry on my local Windows system.
 
-## 6. Conclusion
-
-This project gave me practical experience with Agentic AI, MCP integration, and desktop automation. It helped me understand how an AI agent can interact with a real computer and perform tasks based on simple natural-language instructions.
 
 # AI Laptop Screen Assistant – System Architecture
 
@@ -124,6 +120,8 @@ The AI Laptop Screen Assistant uses Agentic AI to interact with a local Windows 
 ## 5. Practical Outcome
 
 Successfully connected the local Windows system with an AI agent and demonstrated automated Notepad opening and text entry using natural-language instructions.
+
+**Result:** Successfully demonstrated AI-driven desktop interaction and automated text entry on my local Windows system.
 
 ## 6. Conclusion
 
