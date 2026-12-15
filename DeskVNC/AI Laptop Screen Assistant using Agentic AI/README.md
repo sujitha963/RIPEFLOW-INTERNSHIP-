@@ -58,7 +58,6 @@ The AI Laptop Screen Assistant uses Agentic AI to interact with a local Windows 
 | Windows 11 | Executes the requested desktop operations. |
 
 ## 3. Overall Architecture Flow
-'''mermaid
 
 +--------------------------------+
 |             USER               |
@@ -108,7 +107,6 @@ The AI Laptop Screen Assistant uses Agentic AI to interact with a local Windows 
 |       Screen Capture & Check   |
 +--------------------------------+
 
-'''
 ## 4. System Workflow
 
 1. The user provides an instruction through OpenCode.
