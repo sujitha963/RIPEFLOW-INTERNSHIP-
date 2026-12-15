@@ -59,53 +59,58 @@ The AI Laptop Screen Assistant uses Agentic AI to interact with a local Windows 
 
 ## 3. Overall Architecture Flow
 
-+--------------------------------+
-|             USER               |
-|                                |
-|    Natural Language Prompt     |
-+---------------|----------------+
-                |
-                v
-+--------------------------------+
-|            OpenCode            |
-|                                |
-|            AI Agent            |
-|       (Hy4 Flash Free)         |
-+---------------|----------------+
-                |
-                v
-+--------------------------------+
-|        MCP INTEGRATION         |
-|                                |
-|     DeskVNC MCP Connection     |
-+---------------|----------------+
-                |
-                v
-+--------------------------------+
-|            DeskVNC             |
-|                                |
-|     Desktop Access & Control   |
-+---------------|----------------+
-                |
-                v
-+--------------------------------+
-|       TIGHTVNC CONNECTION      |
-|                                |
-|       Local VNC Connection     |
-+---------------|----------------+
-                |
-                v
-+--------------------------------+
-|        WINDOWS 11 SYSTEM       |
-|                                |
-|        Windows Notepad         |
-|                |               |
-|                v               |
-|         Automated Typing       |
-|                |               |
-|                v               |
-|       Screen Capture & Check   |
-+--------------------------------+
+
+```text
++------------------------------+
+|             USER             |
+|                              |
+|   Natural Language Prompt    |
++--------------|---------------+
+               |
+               v
++------------------------------+
+|           OpenCode           |
+|                              |
+|           AI Agent           |
+|       (Hy4 Flash Free)       |
++--------------|---------------+
+               |
+               v
++------------------------------+
+|        MCP INTEGRATION       |
+|                              |
+|     DeskVNC MCP Connection   |
++--------------|---------------+
+               |
+               v
++------------------------------+
+|            DeskVNC           |
+|                              |
+|    Desktop Access & Control  |
++--------------|---------------+
+               |
+               v
++------------------------------+
+|      TIGHTVNC CONNECTION     |
+|                              |
+|       Local VNC Connection   |
++--------------|---------------+
+               |
+               v
++------------------------------+
+|       WINDOWS 11 SYSTEM      |
+|                              |
+|        Windows Notepad       |
+|              |               |
+|              v               |
+|       Automated Typing       |
+|              |               |
+|              v               |
+|     Screen Capture & Check   |
++------------------------------+
+```
+
+
 
 ## 4. System Workflow
 
